@@ -83,15 +83,14 @@ export default function Footer({ onOpenResume }: { onOpenResume?: () => void }) 
                 <Briefcase className="w-3.5 h-3.5" />
                 Hire Me
               </a>
-              {onOpenResume && (
-                <button
-                  onClick={onOpenResume}
-                  className="flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold glass-card hover:border-[var(--primary)] transition-colors cursor-pointer"
-                >
-                  <Download className="w-3.5 h-3.5 text-[var(--primary)]" />
-                  Download Resume
-                </button>
-              )}
+              <a
+                href="/resume/Mayank_Pandey_Resume.pdf"
+                download="Mayank_Pandey_Resume.pdf"
+                className="flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold glass-card hover:border-[var(--primary)] transition-colors cursor-pointer"
+              >
+                <Download className="w-3.5 h-3.5 text-[var(--primary)]" />
+                Download Resume
+              </a>
             </div>
 
             <div className="flex items-center gap-3 pt-1">

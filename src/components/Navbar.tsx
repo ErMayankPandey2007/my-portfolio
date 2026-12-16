@@ -86,13 +86,14 @@ export default function Navbar({ onOpenResume }: { onOpenResume: () => void }) {
             {isLight ? <Moon className="w-5 h-5 text-primary" /> : <Sun className="w-5 h-5 text-primary" />}
           </button>
 
-          <button
-            onClick={onOpenResume}
+          <a
+            href="/resume/Mayank_Pandey_Resume.pdf"
+            download="Mayank_Pandey_Resume.pdf"
             className="flex items-center gap-1.5 px-4 py-2.5 rounded-lg text-sm font-semibold whitespace-nowrap glass-card hover:border-primary/60 transition-all cursor-pointer shrink-0"
           >
             <Download className="w-4 h-4 text-primary" />
             Resume
-          </button>
+          </a>
 
           <a
             href="#contact"
@@ -147,15 +148,14 @@ export default function Navbar({ onOpenResume }: { onOpenResume: () => void }) {
                 </a>
               ))}
               <div className="col-span-2 flex gap-2 pt-2">
-                <button
-                  onClick={() => {
-                    setMobileOpen(false);
-                    onOpenResume();
-                  }}
+                <a
+                  href="/resume/Mayank_Pandey_Resume.pdf"
+                  download="Mayank_Pandey_Resume.pdf"
+                  onClick={() => setMobileOpen(false)}
                   className="flex-1 py-2.5 rounded-lg text-xs font-semibold glass-card text-center cursor-pointer"
                 >
                   Resume
-                </button>
+                </a>
                 <a
                   href="#contact"
                   onClick={() => setMobileOpen(false)}
