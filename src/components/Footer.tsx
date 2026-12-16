@@ -58,43 +58,43 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"
-                className="p-2.5 rounded-xl glass-card hover:border-primary/60 hover:-translate-y-1 transition-all"
+                className="w-11 h-11 rounded-full flex items-center justify-center border border-white/15 hover:border-white/60 hover:scale-125 hover:-translate-y-1 transition-all duration-300"
               >
-                <BrandIcon name="GitHub" className="w-5 h-5" />
+                <BrandIcon name="GitHub" className="w-6 h-6 text-[var(--text)]" />
               </a>
               <a
                 href={personalInfo.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
-                className="p-2.5 rounded-xl glass-card hover:border-primary/60 hover:-translate-y-1 transition-all"
+                className="w-11 h-11 rounded-full flex items-center justify-center border border-[#0A66C2]/30 hover:border-[#0A66C2] hover:scale-125 hover:-translate-y-1 transition-all duration-300"
               >
-                <BrandIcon name="LinkedIn" className="w-5 h-5 text-primary" />
+                <BrandIcon name="LinkedIn" className="w-6 h-6 text-[#0A66C2]" />
               </a>
               <a
                 href={`mailto:${personalInfo.email}`}
                 aria-label="Email"
-                className="p-2.5 rounded-xl glass-card hover:border-primary/60 hover:-translate-y-1 transition-all"
+                className="w-11 h-11 rounded-full flex items-center justify-center border border-[#EA4335]/30 hover:border-[#EA4335] hover:scale-125 hover:-translate-y-1 transition-all duration-300"
               >
-                <BrandIcon name="Email" className="w-5 h-5 text-primary" />
+                <BrandIcon name="Email" className="w-6 h-6 text-[#EA4335]" />
               </a>
               <a
                 href={personalInfo.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
-                className="p-2.5 rounded-xl glass-card hover:border-primary/60 hover:-translate-y-1 transition-all"
+                className="w-11 h-11 rounded-full flex items-center justify-center border border-[#25D366]/30 hover:border-[#25D366] hover:scale-125 hover:-translate-y-1 transition-all duration-300"
               >
-                <BrandIcon name="WhatsApp" className="w-5 h-5 text-primary" />
+                <BrandIcon name="WhatsApp" className="w-6 h-6 text-[#25D366]" />
               </a>
               <a
                 href={personalInfo.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="p-2.5 rounded-xl glass-card hover:border-primary/60 hover:-translate-y-1 transition-all"
+                className="w-11 h-11 rounded-full flex items-center justify-center border border-[#E4405F]/30 hover:border-[#E4405F] hover:scale-125 hover:-translate-y-1 transition-all duration-300"
               >
-                <BrandIcon name="Instagram" className="w-5 h-5 text-primary" />
+                <BrandIcon name="Instagram" className="w-6 h-6 text-[#E4405F]" />
               </a>
             </div>
           </div>

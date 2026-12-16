@@ -62,7 +62,9 @@ export default function SkillsSection() {
               transition={{ duration: 0.3, delay: Math.min(idx * 0.03, 0.3) }}
             >
               <div className="glass-card rounded-xl p-4 h-full flex flex-col items-center justify-center text-center gap-2.5 group hover:border-primary/60 transition-all">
-                <BrandIcon name={skill.name} className="size-11 transition-transform group-hover:scale-110" />
+                <div className="w-16 h-16 rounded-full flex items-center justify-center border border-white/10 group-hover:border-primary/60 group-hover:scale-125 group-hover:-translate-y-1 transition-all duration-300">
+                  <BrandIcon name={skill.name} className="size-10" />
+                </div>
                 <h3 className="font-heading font-semibold text-sm text-[var(--text)]">
                   {skill.name}
                 </h3>

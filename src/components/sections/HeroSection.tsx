@@ -1,4 +1,4 @@
-﻿import RoleTypewriter from "../RoleTypewriter";
+import RoleTypewriter from "../RoleTypewriter";
 import Image from "next/image";
 import BrandIcon from "@/components/BrandIcon";
 import { ArrowUpRight } from "lucide-react";
@@ -38,11 +38,17 @@ export default function HeroSection() {
               <BrandIcon eager name="WhatsApp" /> WhatsApp me
             </a>
           </div>
-          <div className="mt-5 flex gap-4">
+          <div className="mt-6 flex flex-wrap gap-4">
             {links.map(({ label, href }) => (
-              <a key={label} aria-label={label} href={href} target="_blank" rel="noopener noreferrer"
-                className="grid size-8 place-items-center transition-transform hover:-translate-y-1">
-                <BrandIcon eager name={label} className="size-5" />
+              <a
+                key={label}
+                aria-label={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="grid w-12 h-12 place-items-center rounded-full border border-white/15 hover:border-primary hover:scale-125 hover:-translate-y-1 transition-all duration-300"
+              >
+                <BrandIcon eager name={label} className="size-6" />
               </a>
             ))}
           </div>
