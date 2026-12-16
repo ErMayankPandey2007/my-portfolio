@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <title>Mayank Pandey</title>
+  <defs>
+    <linearGradient id="plum" x2=".85" y2="1">
+      <stop stop-color="#453526"/>
+      <stop offset="1" stop-color="#090909"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="24" fill="url(#plum)"/>
+  <g transform="translate(6 0) skewX(-7)">
+    <path fill="white" d="M12 73V23H24L37 45L50 23H62V73H50V44L37 65L24 44V73Z"/>
+    <path fill="#d6b371" d="M62 23H67A18 18 0 0 1 67 59H62V48H67A7 7 0 0 0 67 34H62Z"/>
+    <circle cx="76" cy="68" r="5" fill="#d6b371"/>
+  </g>
+</svg>

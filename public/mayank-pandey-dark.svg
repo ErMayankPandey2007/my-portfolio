@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 68" width="456" height="68">
+<title>Mayank Pandey</title>
+<defs><linearGradient id="sunset" x2=".9" y2="1"><stop stop-color="#ffe1a1"/><stop offset="1" stop-color="#af792d"/></linearGradient></defs>
+<g transform="translate(12 6) skewX(-12)">
+<path fill="#fff6ec" d="M0 55V1H12L26 26L40 1H52L26 47L12 22V55Z"/>
+<path fill="url(#sunset)" d="M40 28L55 1H63C88 1 88 39 63 39H57V27H63C72 27 72 13 63 13H61L52 30V55H40Z"/>
+</g>
+<g fill="#fff6ec" fill-rule="evenodd">
+<path transform="translate(105 15)" d="M0 32V0H7L17 16L27 0H34V32H27V12L17 27L7 12V32Z"/>
+<path transform="translate(141 15)" d="M18 9H25V32H18V29Q15 33 10 32.5C-4 31 -4 9 10 8.5Q15 8 18 12ZM18 20.5A5.7 5.7 0 1 0 6.6 20.5A5.7 5.7 0 1 0 18 20.5"/>
+<path transform="translate(168 15)" d="M0 9H7.5L13 24L18 9H25L15 35Q12 43 2 41L3 35Q8 36 9.5 32Z"/>
+<path transform="translate(195 15)" d="M18 9H25V32H18V29Q15 33 10 32.5C-4 31 -4 9 10 8.5Q15 8 18 12ZM18 20.5A5.7 5.7 0 1 0 6.6 20.5A5.7 5.7 0 1 0 18 20.5"/>
+<path transform="translate(222 15)" d="M0 32V9H7V12C12 5 23 8 23 18V32H16V19Q16 14.8 12 14.8Q7 14.8 7 20V32Z"/>
+<path transform="translate(247 15)" d="M0 32V0H7V18L15 9H24L14 20L24 32H15L9 24L7 26V32Z"/>
+</g><g fill="#d6b371" fill-rule="evenodd">
+<path transform="translate(283 15)" d="M0 32V0H14C30 0 30 22 14 22H7V32ZM7 6.5V15.5H14C20 15.5 20 6.5 14 6.5Z"/>
+<path transform="translate(311 15)" d="M18 9H25V32H18V29Q15 33 10 32.5C-4 31 -4 9 10 8.5Q15 8 18 12ZM18 20.5A5.7 5.7 0 1 0 6.6 20.5A5.7 5.7 0 1 0 18 20.5"/>
+<path transform="translate(338 15)" d="M0 32V9H7V12C12 5 23 8 23 18V32H16V19Q16 14.8 12 14.8Q7 14.8 7 20V32Z"/>
+<path transform="translate(363 15)" d="M18 0H25V32H18V29Q15 33 10 32.5C-4 31 -4 9 10 8.5Q15 8 18 12ZM18 20.5A5.7 5.7 0 1 0 6.6 20.5A5.7 5.7 0 1 0 18 20.5"/>
+<path transform="translate(390 15)" d="M24 22.5H7C8 28 15 28 18 25L23 28C16 37 0 32.5 0 20.5C0 5 25 3 24 22.5ZM7 18H17C16 12 8 12 7 18Z"/>
+<path transform="translate(416 15)" d="M0 9H7.5L13 24L18 9H25L15 35Q12 43 2 41L3 35Q8 36 9.5 32Z"/>
+
+</g>
+<circle cx="448" cy="43" r="4.4" fill="#d6b371"/>
+</svg>

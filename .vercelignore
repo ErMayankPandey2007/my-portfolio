@@ -1,0 +1,4 @@
+.env*
+.git
+public/images/mayank-hero.png
+public/portrait-mask.svg
