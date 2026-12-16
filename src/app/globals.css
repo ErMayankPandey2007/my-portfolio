@@ -175,12 +175,12 @@ html:not(.light) .brand-icon,
   }
 }
 
-html.light .landscape-logo img:last-child,
-html:not(.light) .landscape-logo img:first-child {
+html:not(.dark) .landscape-logo img:last-child,
+html.dark .landscape-logo img:first-child {
   display: none;
 }
 .landscape-logo { aspect-ratio: 456 / 68; }
-html:not(.light) .solid {
+html.dark .solid {
   background: #d6b371;
   color: #100f0c;
 }
