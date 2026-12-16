@@ -13,7 +13,7 @@ const navLinks = allLinks.filter(link =>
 export default function Navbar({ onOpenResume }: { onOpenResume: () => void }) {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
-  const [isLight, setIsLight] = useState(false);
+  const [isLight, setIsLight] = useState(true);
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
@@ -35,7 +35,7 @@ export default function Navbar({ onOpenResume }: { onOpenResume: () => void }) {
   const toggleTheme = () => {
     const next = !isLight;
     setIsLight(next);
-    document.documentElement.classList.toggle("light", next);
+    document.documentElement.classList.toggle("dark", !next);
   };
 
   return (

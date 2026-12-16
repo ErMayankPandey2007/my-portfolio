@@ -4,6 +4,16 @@
   --ink: #090909;
   --paper: #ffffff;
   --brand: #815924;
+  --bg: #fffaf4;
+  --card: var(--paper);
+  --text: var(--ink);
+  --primary: var(--brand);
+  --card-border: color-mix(in srgb, var(--ink) 13%, transparent);
+  --text-muted: color-mix(in srgb, var(--ink) 74%, var(--paper));
+  --nav-bg: var(--bg);
+}
+
+html.dark {
   --bg: var(--ink);
   --text: var(--paper);
   --primary: #d6b371;
@@ -11,15 +21,6 @@
   --card-border: color-mix(in srgb, var(--paper) 13%, transparent);
   --text-muted: color-mix(in srgb, var(--paper) 74%, var(--ink));
   --nav-bg: var(--bg);
-}
-
-html.light {
-  --bg: #fffaf4;
-  --card: var(--paper);
-  --text: var(--ink);
-  --primary: var(--brand);
-  --card-border: color-mix(in srgb, var(--ink) 13%, transparent);
-  --text-muted: color-mix(in srgb, var(--ink) 74%, var(--paper));
 }
 
 @theme inline {

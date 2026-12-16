@@ -39,7 +39,7 @@ export default function HomePage() {
         <ContactSection />
       </main>
 
-      <Footer />
+      <Footer onOpenResume={() => setResumeOpen(true)} />
       <ResumeModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
     </>
   );

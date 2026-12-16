@@ -2,11 +2,12 @@
 
 import BrandIcon from "@/components/BrandIcon";
 import React, { useEffect, useState } from "react";
+import { Phone, Mail, MapPin, Briefcase, Download } from "lucide-react";
 
 import { navLinks, personalInfo } from "@/data/portfolio";
 import { MPLandscapeLogo } from "./MPLogo";
 
-export default function Footer() {
+export default function Footer({ onOpenResume }: { onOpenResume?: () => void }) {
   const [year, setYear] = useState(2026);
 
   useEffect(() => {
@@ -47,12 +48,53 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Socials */}
-          <div>
-            <h4 className="font-heading font-semibold text-sm uppercase tracking-wider text-[var(--text)] mb-4">
+          {/* Connect */}
+          <div className="space-y-4">
+            <h4 className="font-heading font-semibold text-sm uppercase tracking-wider text-[var(--text)]">
               Connect
             </h4>
-            <div className="flex items-center gap-3">
+
+            <div className="space-y-2 text-sm text-[var(--text-muted)]">
+              <a
+                href={`tel:${personalInfo.phone.replace(/\s+/g, "")}`}
+                className="flex items-center gap-2.5 hover:text-[var(--text)] transition-colors"
+              >
+                <Phone className="w-4 h-4 text-[var(--primary)] shrink-0" />
+                <span>{personalInfo.phone}</span>
+              </a>
+              <a
+                href={`mailto:${personalInfo.email}`}
+                className="flex items-center gap-2.5 hover:text-[var(--text)] transition-colors"
+              >
+                <Mail className="w-4 h-4 text-[var(--primary)] shrink-0" />
+                <span>{personalInfo.email}</span>
+              </a>
+              <div className="flex items-center gap-2.5">
+                <MapPin className="w-4 h-4 text-[var(--primary)] shrink-0" />
+                <span>{personalInfo.location}</span>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-2.5 pt-1">
+              <a
+                href="#contact"
+                className="flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold text-white bg-gradient-to-r from-[#8B5CF6] to-[#D946EF] hover:opacity-90 transition-opacity"
+              >
+                <Briefcase className="w-3.5 h-3.5" />
+                Hire Me
+              </a>
+              {onOpenResume && (
+                <button
+                  onClick={onOpenResume}
+                  className="flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold glass-card hover:border-[var(--primary)] transition-colors cursor-pointer"
+                >
+                  <Download className="w-3.5 h-3.5 text-[var(--primary)]" />
+                  Download Resume
+                </button>
+              )}
+            </div>
+
+            <div className="flex items-center gap-3 pt-1">
               <a
                 href={personalInfo.githubUrl}
                 target="_blank"
