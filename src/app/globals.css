@@ -187,12 +187,14 @@ html:not(.light) .solid {
 header .glass-card, header .solid, main .glass-card:not(.rounded-full) { border-radius: 4px; }
 header .solid { text-transform: uppercase; font-size: 11px; letter-spacing: .06em; }
 #home {
-  background: radial-gradient(ellipse 40% 80% at 76% 48%, #4d1016 0%, #25090c 43%, transparent 88%),
-    radial-gradient(ellipse at 5% 40%, #101024, transparent 45%), var(--bg);
+  background: radial-gradient(ellipse at 76% 48%, #f7d9c9, transparent 54%), var(--bg);
   border-bottom: 1px solid var(--card-border);
   overflow: hidden;
 }
-html.light #home { background: radial-gradient(ellipse at 76% 48%, #f7d9c9, transparent 54%); }
+html.dark #home {
+  background: radial-gradient(ellipse 40% 80% at 76% 48%, #4d1016 0%, #25090c 43%, transparent 88%),
+    radial-gradient(ellipse at 5% 40%, #101024, transparent 45%), var(--bg);
+}
 .page-width {
   width: 100%;
   max-width: 80rem;
@@ -268,8 +270,8 @@ main h3 { letter-spacing: -.025em; }
   .hero-actions a { padding-inline: 16px; }
 }
 @media (max-width: 720px) {
-  #home { background: radial-gradient(ellipse 80% 45% at 50% 29%, #401014, transparent), var(--bg); }
-  html.light #home { background: radial-gradient(ellipse 80% 45% at 50% 29%, #f9e2d6, transparent); }
+  #home { background: radial-gradient(ellipse 80% 45% at 50% 29%, #f9e2d6, transparent), var(--bg); }
+  html.dark #home { background: radial-gradient(ellipse 80% 45% at 50% 29%, #401014, transparent), var(--bg); }
   .hero-stage {
     min-height: auto;
     padding-block: 80px 16px;
