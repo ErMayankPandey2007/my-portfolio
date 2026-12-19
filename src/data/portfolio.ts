@@ -29,9 +29,9 @@ export const personalInfo = {
     ],
     stats: [
       { label: "Years of Experience", value: 1, suffix: "+" },
-      { label: "Projects Completed", value: 15, suffix: "+" },
+      { label: "Projects Completed", value: 30, suffix: "+" },
       { label: "Technologies Used", value: 20, suffix: "+" },
-      { label: "Clients Served", value: 12, suffix: "+" },
+      { label: "Clients Served", value: 20, suffix: "+" },
     ],
   },
 };
