@@ -137,7 +137,14 @@ export default function Navbar({ onOpenResume }: { onOpenResume: () => void }) {
                 <a
                   key={link.href}
                   href={link.href}
-                  onClick={() => setMobileOpen(false)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setMobileOpen(false);
+                    const id = link.href.replace("#", "");
+                    setTimeout(() => {
+                      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+                    }, 150);
+                  }}
                   className={`px-3 py-2 rounded-lg text-sm font-medium ${
                     activeSection === link.href.replace("#", "")
                       ? "bg-primary/20 text-[var(--text)]"
@@ -158,7 +165,13 @@ export default function Navbar({ onOpenResume }: { onOpenResume: () => void }) {
                 </a>
                 <a
                   href="#contact"
-                  onClick={() => setMobileOpen(false)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setMobileOpen(false);
+                    setTimeout(() => {
+                      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+                    }, 150);
+                  }}
                   className="flex-1 py-2.5 rounded-lg text-xs font-semibold text-center solid"
                 >
                   Hire Me
